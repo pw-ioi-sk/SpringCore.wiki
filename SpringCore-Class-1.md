@@ -1,5 +1,3 @@
-# Spring Core – Batch 2, Class 1
-
 Notes and a working example covering the core ideas of the Spring Framework: **IoC, Dependency Injection, the Spring Container, bean annotations, bean scopes and the bean lifecycle**.
 
 Everything below is explained using the classes in this project (`Laptop`, `Student`, `User`, `AppConfig`, `Main`). Where the project does not demonstrate a topic yet, a short snippet built on the **same classes** is shown and marked **➕ Extension**.
